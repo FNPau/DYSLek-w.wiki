@@ -1,6 +1,6 @@
 # Dyspenser do Leków 
 ## Projekt Interdyscyplinarny proj. zesp.
-Prowadzący: Dr inż. Paweł Krowicki
+Prowadzący: Dr inż. Paweł Krowicki,
 Grupa: Poniedziałek 13:15, M00-92c1
 > > Autorzy:
 > 1. Paweł Jezuita
